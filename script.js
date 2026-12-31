@@ -1,4 +1,4 @@
-
+﻿
   function toggleMobileMenu() {
     const menu = document.getElementById('mobile-menu');
     menu.classList.toggle('hidden');
@@ -45,13 +45,13 @@
   }
 
   document.addEventListener('DOMContentLoaded', function () {
-    // 🔁 Add click event to mobile menu button
+    // ðŸ” Add click event to mobile menu button
     const menuBtn = document.getElementById('mobile-menu-btn');
     if (menuBtn) {
       menuBtn.addEventListener('click', toggleMobileMenu);
     }
 
-    // 🚀 Smooth scroll for nav links
+    // ðŸš€ Smooth scroll for nav links
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       anchor.addEventListener('click', function (e) {
         e.preventDefault();
@@ -63,7 +63,7 @@
           });
         }
 
-        // 🧹 Hide mobile menu after clicking a link (on small screens)
+        // ðŸ§¹ Hide mobile menu after clicking a link (on small screens)
         const mobileMenu = document.getElementById('mobile-menu');
         if (window.innerWidth < 768 && mobileMenu) {
           mobileMenu.classList.add('hidden');
@@ -71,7 +71,7 @@
       });
     });
 
-    // 📊 Animate progress bars when in view
+    // ðŸ“Š Animate progress bars when in view
     const impactSection = document.querySelector('#impact');
     if (impactSection) {
       const observer = new IntersectionObserver(entries => {
@@ -92,8 +92,6 @@
         const formModal = document.getElementById("form-modal");
         const closeFormBtn = document.getElementById("close-form");
 
-        const contactForm = document.getElementById("contact-form");
-        const iframe = document.querySelector("iframe[name='hidden-iframe']");
         const thankYouModal = document.getElementById("thank-you-modal");
         const closeBtn = document.getElementById("close-modal");
 
@@ -109,23 +107,6 @@
         closeFormBtn.addEventListener("click", () => {
           formModal.classList.add("hidden");
           formModal.classList.remove("flex");
-        });
-
-        // Track submission
-        contactForm.addEventListener("submit", () => {
-          contactForm.dataset.submitted = "true";
-        });
-
-        // Show thank-you modal after iframe load
-        iframe.addEventListener("load", () => {
-          if (contactForm.dataset.submitted === "true") {
-            formModal.classList.add("hidden"); // close form modal
-            thankYouModal.classList.remove("hidden");
-            thankYouModal.classList.add("flex");
-
-            contactForm.reset();
-            contactForm.dataset.submitted = "false";
-          }
         });
 
         // Close thank-you modal

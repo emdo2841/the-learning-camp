@@ -1,0 +1,281 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Thank you | Karatu Initiative</title>
+<meta content="Karatu Learning is a non-profit organization dedicated to empowering education and improving literacy for children across Northern Nigeria using TaRL methodology." name="description"/>
+<meta content="Karatu Learning, Education NGO Nigeria, Northern Nigeria Education, Literacy Charity, School Support Abuja, Kano, Kaduna, TaRL" name="keywords"/>
+<meta content="Karatu Learning" name="author"/>
+<meta content="index, follow" name="robots"/>
+<meta content="website" property="og:type"/>
+<meta content="https://karatulearning.org/" property="og:url"/>
+<meta content="Karatu Learning - Empowering Education in Northern Nigeria" property="og:title"/>
+<meta content="We are dedicated to providing quality education access to every child in Northern Nigeria using proven methodologies." property="og:description"/>
+<meta content="https://karatulearning.org/images/karatu-social-preview.jpeg" property="og:image"/>
+<meta property="og:image:alt" content="Karatu Initiative logo on a white background">
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://karatulearning.org/" name="twitter:url"/>
+<meta content="Karatu Learning - Education NGO" name="twitter:title"/>
+<meta content="Empowering children in Northern Nigeria through education and literacy programs." name="twitter:description"/>
+<meta content="https://karatulearning.org/images/karatu-social-preview.jpeg" name="twitter:image"/>
+<meta name="twitter:image:alt" content="Karatu Initiative logo on a white background">
+<link href="https://karatulearning.org/support.html" rel="canonical"/>
+<script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "NGO",
+      "name": "Karatu Learning",
+      "url": "https://karatulearning.org",
+      "logo": "https://karatulearning.org/images/logo.png",
+      "description": "An education NGO based in Northern Nigeria focused on literacy and learning camps.",
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Northern Nigeria"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "NG",
+        "addressRegion": "Kano" 
+      },
+      "sameAs": [
+        "https://www.facebook.com/wazirii",
+        "https://www.linkedin.com/company/the-learning-camp/"
+      ]
+    }
+    </script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+<script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Raleway', 'sans-serif'],
+                        serif: ['Raleway', 'serif'], 
+                    },
+                    colors: {
+                        primary: {
+                            DEFAULT: 'hsl(142, 76%, 36%)', // Green
+                            foreground: 'hsl(0, 0%, 100%)',
+                            light: 'hsl(142, 56%, 46%)',
+                            dark: 'hsl(142, 86%, 26%)',
+                        },
+                        secondary: {
+                            DEFAULT: 'hsl(212, 95%, 52%)', // Blue
+                            foreground: 'hsl(0, 0%, 100%)',
+                            light: 'hsl(212, 85%, 62%)',
+                            dark: 'hsl(212, 100%, 42%)',
+                        },
+                        accent: {
+                            DEFAULT: 'hsl(45, 93%, 47%)', // Yellow/Gold
+                            foreground: 'hsl(215, 25%, 15%)',
+                            light: 'hsl(45, 93%, 57%)',
+                        },
+                        muted: {
+                            DEFAULT: 'hsl(210, 20%, 96%)',
+                            foreground: 'hsl(215, 16%, 47%)',
+                        },
+                        background: 'hsl(0, 0%, 100%)',
+                        foreground: 'hsl(215, 25%, 15%)', // Dark Text
+                        border: 'hsl(214, 32%, 91%)',
+                    },
+                    backgroundImage: {
+                        'gradient-hero': 'linear-gradient(135deg, hsl(142, 76%, 36%) 0%, hsl(212, 95%, 52%) 100%)',
+                        'gradient-section': 'linear-gradient(180deg, hsl(210, 20%, 96%) 0%, hsl(0, 0%, 100%) 100%)',
+                        'gradient-card': 'linear-gradient(145deg, hsl(0, 0%, 100%) 0%, hsl(210, 20%, 96%) 100%)',
+                        'gradient-premium': 'linear-gradient(135deg, hsl(142, 56%, 46%) 0%, hsl(212, 85%, 62%) 50%, hsl(45, 93%, 57%) 100%)',
+                    },
+                    boxShadow: {
+                        'soft': '0 4px 6px -1px hsl(142, 76%, 36%, 0.1), 0 2px 4px -1px hsl(142, 76%, 36%, 0.06)',
+                        'medium': '0 10px 15px -3px hsl(142, 76%, 36%, 0.1), 0 4px 6px -2px hsl(142, 76%, 36%, 0.05)',
+                        'large': '0 20px 25px -5px hsl(142, 76%, 36%, 0.1), 0 10px 10px -5px hsl(142, 76%, 36%, 0.04)',
+                        'premium': '0 25px 50px -12px hsl(142, 76%, 36%, 0.25)',
+                        'glow': '0 0 40px hsl(142, 76%, 36%, 0.15)',
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-in-out',
+                        'slide-in-top': 'slideInTop 1s ease-out',
+                        'slide-in-bottom': 'slideInBottom 1s ease-out',
+                        'slide-in-left': 'slideInLeft 1s ease-out',
+                        'slide-in-right': 'slideInRight 1s ease-out',
+                        'bounce-custom': 'bounceCustom 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55)',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' }
+                        },
+                        slideInTop: {
+                            '0%': { transform: 'translateY(-30px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' }
+                        },
+                        slideInBottom: {
+                            '0%': { transform: 'translateY(30px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' }
+                        },
+                        slideInLeft: {
+                            '0%': { transform: 'translateX(-30px)', opacity: '0' },
+                            '100%': { transform: 'translateX(0)', opacity: '1' }
+                        },
+                        slideInRight: {
+                            '0%': { transform: 'translateX(30px)', opacity: '0' },
+                            '100%': { transform: 'translateX(0)', opacity: '1' }
+                        },
+                        bounceCustom: {
+                            '0%': { transform: 'scale(0.8)', opacity: '0' },
+                            '50%': { transform: 'scale(1.05)', opacity: '0.8' },
+                            '100%': { transform: 'scale(1)', opacity: '1' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .animate-delay-200 { animation-delay: 200ms; }
+        .animate-delay-300 { animation-delay: 300ms; }
+        .animate-delay-400 { animation-delay: 400ms; }
+        .animate-delay-500 { animation-delay: 500ms; }
+        .animate-delay-700 { animation-delay: 700ms; }
+
+        .btn-hero {
+            background: linear-gradient(135deg, hsl(142, 76%, 36%) 0%, hsl(212, 95%, 52%) 100%);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .btn-hero:hover {
+            box-shadow: 0 0 40px hsl(142, 76%, 36%, 0.15);
+            transform: scale(1.05);
+        }
+
+        .btn-premium {
+            background: linear-gradient(135deg, hsl(142, 56%, 46%) 0%, hsl(212, 85%, 62%) 50%, hsl(45, 93%, 57%) 100%);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .btn-premium:hover {
+            box-shadow: 0 25px 50px -12px hsl(142, 76%, 36%, 0.25);
+            transform: scale(1.05);
+        }
+
+        .btn-outline-premium {
+            border: 2px solid hsl(142, 76%, 36%);
+            color: hsl(142, 76%, 36%);
+            background: transparent;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .btn-outline-premium:hover {
+            background: hsl(142, 76%, 36%);
+            color: hsl(0, 0%, 100%);
+            box-shadow: 0 10px 15px -3px hsl(142, 76%, 36%, 0.1);
+            transform: scale(1.05);
+        }
+
+        .card-premium {
+            background: linear-gradient(145deg, hsl(0, 0%, 100%) 0%, hsl(210, 20%, 96%) 100%);
+            box-shadow: 0 20px 25px -5px hsl(142, 76%, 36%, 0.1);
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-premium:hover {
+            box-shadow: 0 25px 50px -12px hsl(142, 76%, 36%, 0.25);
+            transform: translateY(-5px);
+        }
+
+        /* Fallback Placeholders */
+        .team-image-innocent { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" fill="%23059669"/><circle cx="256" cy="200" r="80" fill="%23ffffff" opacity="0.9"/><rect x="176" y="280" width="160" height="200" rx="20" fill="%23ffffff" opacity="0.9"/><text x="256" y="450" text-anchor="middle" font-family="Arial" font-size="24" fill="%23065f46">IW</text></svg>'); }
+        .team-image-blessing { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" fill="%23059669"/><circle cx="256" cy="200" r="80" fill="%23ffffff" opacity="0.9"/><rect x="176" y="280" width="160" height="200" rx="20" fill="%23ffffff" opacity="0.9"/><text x="256" y="450" text-anchor="middle" font-family="Arial" font-size="24" fill="%23065f46">BO</text></svg>'); }
+        .program-image { background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="%23059669"/><rect x="100" y="150" width="600" height="300" rx="20" fill="%23ffffff" opacity="0.9"/><circle cx="200" cy="250" r="30" fill="%23065f46"/><circle cx="300" cy="250" r="30" fill="%23065f46"/><circle cx="400" cy="250" r="30" fill="%23065f46"/><rect x="150" y="320" width="500" height="20" rx="10" fill="%23065f46" opacity="0.6"/><rect x="150" y="360" width="400" height="20" rx="10" fill="%23065f46" opacity="0.4"/></svg>'); }
+    </style>
+</head>
+<body class="font-sans text-foreground bg-white">
+<div class="bg-foreground text-white text-sm"><div class="max-w-6xl mx-auto px-4 py-2 flex justify-between gap-3"><span>Every child learning at the right level</span><a href="support.html#contact">Contact</a></div></div>
+<header class="bg-white sticky top-0 z-50 border-b border-border"><div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between"><a href="index.html"><img alt="Karatu Logo" class="h-36 w-auto object-contain" src="/images/Gemini_Generated_Image_onm90aonm90aonm9-Photoroom.png"/></a>
+<nav class="hidden md:flex items-center gap-6 font-medium"><a class="py-2 hover:text-primary" href="about.html">About us</a><a class="py-2 hover:text-primary" href="what-we-do.html">What we do</a><a class="py-2 hover:text-primary" href="evidence.html">The evidence</a><a class="py-2 hover:text-primary" href="support.html">Support us</a><a class="inline-block rounded-lg bg-primary text-white font-semibold px-6 py-3 hover:bg-primary-dark" href="support.html#contact">Book a meeting</a></nav>
+<button id="nav-btn" class="md:hidden p-2 text-2xl" aria-label="Menu" aria-expanded="false">â˜°</button></div>
+<nav id="nav-menu" class="hidden md:hidden px-4 pb-4 flex flex-col font-medium"><a class="py-2 hover:text-primary" href="about.html">About us</a><a class="py-2 hover:text-primary" href="what-we-do.html">What we do</a><a class="py-2 hover:text-primary" href="evidence.html">The evidence</a><a class="py-2 hover:text-primary" href="support.html">Support us</a><a class="inline-block rounded-lg bg-primary text-white font-semibold px-6 py-3 hover:bg-primary-dark text-center" href="support.html#contact">Book a meeting</a></nav></header>
+<span hidden><i id="mobile-menu-btn"></i><i id="mobile-menu"></i><i id="menu-icon"></i><i id="close-icon"></i></span>
+<main>
+<section class="py-24 px-4 text-center"><h1 id="payment-result" role="status" class="text-2xl font-bold mb-6">Checking your paymentâ€¦</h1><a class="text-primary underline" href="index.html">Back to home</a></section>
+</main>
+<footer class="bg-gray-900 text-white border-t border-gray-800" id="footer">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8 py-16">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+<div class="lg:col-span-1">
+<div class="mb-6 h-20">
+<a href="/"><img alt="Karatu Learning Logo" class="h-32 w-auto object-contain" src="/images/gemin-white.png"/></a>
+</div>
+<p class="text-gray-400 mb-6 leading-relaxed font-normal">
+                    Transforming education across Northern Nigeria through innovative, evidence-based teaching methodologies.
+                </p>
+<div class="flex items-center gap-2 mb-6">
+<span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-green-500/10 text-green-500 border border-green-500/20">
+                        D-Prize Grant Recipient
+                    </span>
+</div>
+<div class="flex space-x-4">
+<a class="text-gray-400 hover:text-green-500 transition-colors" href="https://www.facebook.com/wazirii" target="_blank">
+<i class="h-5 w-5" data-lucide="facebook"></i>
+</a>
+<a class="text-gray-400 hover:text-green-500 transition-colors" href="https://www.linkedin.com/company/the-learning-camp/" target="_blank">
+<i class="h-5 w-5" data-lucide="linkedin"></i>
+</a>
+<a class="text-gray-400 hover:text-green-500 transition-colors" href="mailto:innocent@karatulearning.org">
+<i class="h-5 w-5" data-lucide="mail"></i>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-semibold mb-6 text-white uppercase tracking-wider text-sm">Quick Links</h4>
+<ul class="space-y-3">
+<li><a class="text-gray-400 hover:text-green-500 transition-colors font-normal" href="about.html">Mission</a></li>
+<li><a class="text-gray-400 hover:text-green-500 transition-colors font-normal" href="what-we-do.html">Our Programs</a></li>
+<li><a class="text-gray-400 hover:text-green-500 transition-colors font-normal" href="about.html">Impact</a></li>
+<li><a class="text-gray-400 hover:text-green-500 transition-colors font-medium" href="support.html#contact">Support Us</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-semibold mb-6 text-white uppercase tracking-wider text-sm">Get Involved</h4>
+<ul class="space-y-3">
+<li><a class="text-gray-400 hover:text-green-500 transition-colors font-normal" href="what-we-do.html">Teaching at the Right Level</a></li>
+<li><a class="text-gray-400 hover:text-green-500 transition-colors font-normal" href="what-we-do.html">Teacher Peer Mentorship</a></li>
+<li><a class="text-gray-400 hover:text-green-500 transition-colors font-normal" href="support.html#contact">Partner with Us</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-semibold mb-6 text-white uppercase tracking-wider text-sm">Contact Info</h4>
+<div class="space-y-4 text-sm text-gray-400">
+<div class="group">
+<div class="font-medium text-white flex items-center gap-2 mb-1">
+<i class="w-4 h-4 text-green-500" data-lucide="phone"></i> Phone
+                        </div>
+<a class="hover:text-green-500 transition-colors block" href="tel:+2348135779873">
+                            +234 813 577 9873
+                        </a>
+</div>
+<div class="group">
+<div class="font-medium text-white flex items-center gap-2 mb-1">
+<i class="w-4 h-4 text-green-500" data-lucide="mail"></i> Email
+                        </div>
+<a class="hover:text-green-500 transition-colors block truncate" href="mailto:innocent@karatulearning.org?subject=Inquiry">
+                            innocent@karatulearning.org
+                        </a>
+</div>
+</div>
+</div>
+</div>
+<div class="border-t border-gray-800 mt-16 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-sm text-gray-500 italic">
+                Empowering the next generation of Northern Nigerian scholars.
+            </p>
+<div class="text-sm text-gray-500">
+                Â© 2026 Karatu Initiative. All rights reserved.
+            </div>
+</div>
+</div>
+</footer>
+<script>window.lucide&&lucide.createIcons()</script>
+<script src="site.js"></script>
+</body>
+</html>

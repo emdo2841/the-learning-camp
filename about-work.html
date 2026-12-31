@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -7,7 +7,15 @@
     <title>Learning Camp - Empowering Education for Every Child</title>
     <meta name="description"
         content="EduHope Nigeria is dedicated to providing quality education opportunities for underprivileged child ren across Nigeria, breaking the cycle of poverty through learning.">
-    <script src="https://cdn.tailwindcss.com"></script>
+    <meta property="og:type" content="website">
+<meta property="og:title" content="Learning Camp - Empowering Education for Every Child">
+<meta property="og:description" content="Learning Camp Initiative is dedicated to providing quality education opportunities for children across Nigeria.">
+<meta property="og:image" content="https://karatulearning.org/images/karatu-social-preview.jpeg">
+<meta property="og:image:alt" content="Karatu Initiative logo on a white background">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://karatulearning.org/images/karatu-social-preview.jpeg">
+<meta name="twitter:image:alt" content="Karatu Initiative logo on a white background">
+<script src="https://cdn.tailwindcss.com"></script>
     <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
     <link rel="stylesheet" href="/style.css">
 </head>
@@ -138,52 +146,21 @@
                     class="absolute top-3 right-3 text-gray-500 hover:text-gray-700 text-xl">&times;</button>
         
                 <!-- Contact Form -->
-                <form id="contact-form" method="POST" action="https://formsubmit.co/39d25dba5e91c070b9b69e566f1f4035"
-                    target="hidden-iframe" class="space-y-6">
-        
-                    <!-- Hidden inputs -->
-                    <input type="hidden" name="_captcha" value="false">
-                    <input type="hidden" name="_template" value="box">
-                    <input type="hidden" name="_subject" value="New Contact Message">
-                    <!-- <input type="hidden" name="_cc" value="emdo2841@gmail.com"> -->
-                    <input type="hidden" name="_next" value="about:blank">
-        
+                <form id="contact-form" class="space-y-6" data-resend-contact data-subject="Website contact message">
                     <h3 class="text-xl font-semibold mb-4">Send us a message</h3>
-        
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                        <div>
-                            <label for="firstName" class="text-sm font-medium">First Name</label>
-                            <input id="firstName" name="First Name" required
-                                class="w-full border px-4 py-3 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none" />
-                        </div>
-                        <div>
-                            <label for="lastName" class="text-sm font-medium">Last Name</label>
-                            <input id="lastName" name="Last Name" required
-                                class="w-full border px-4 py-3 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none" />
-                        </div>
+                        <div><label for="firstName" class="text-sm font-medium">First Name</label><input id="firstName" name="First Name" required class="w-full border px-4 py-3 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none" /></div>
+                        <div><label for="lastName" class="text-sm font-medium">Last Name</label><input id="lastName" name="Last Name" required class="w-full border px-4 py-3 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none" /></div>
                     </div>
-        
-                    <div>
-                        <label for="email" class="text-sm font-medium">Email</label>
-                        <input id="email" type="email" name="Email" required
-                            class="w-full border px-4 py-3 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none" />
-                    </div>
-        
-                    <div>
-                        <label for="message" class="text-sm font-medium">Message</label>
-                        <textarea id="message" name="Message" rows="4" required
-                            class="w-full border px-4 py-3 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none resize-none"></textarea>
-                    </div>
-        
-                    <button type="submit" class="bg-blue-600 text-white px-6 py-3 rounded-lg w-full font-semibold">
-                        Send Message
-                    </button>
+                    <div><label for="email" class="text-sm font-medium">Email</label><input id="email" type="email" name="Email" required class="w-full border px-4 py-3 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none" /></div>
+                    <div><label for="message" class="text-sm font-medium">Message</label><textarea id="message" name="Message" rows="4" required class="w-full border px-4 py-3 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none resize-none"></textarea></div>
+                    <button type="submit" class="bg-blue-600 text-white px-6 py-3 rounded-lg w-full font-semibold">Send Message</button>
                 </form>
             </div>
         </div>
         
-        <!-- Hidden iframe -->
-        <iframe name="hidden-iframe" style="display:none;"></iframe>
+        
+        
         <!-- Thank You Modal -->
         <div id="thank-you-modal" class="hidden fixed inset-0 bg-black bg-opacity-50 items-center justify-center z-50">
             <div class="bg-white rounded-lg p-6 max-w-sm w-full shadow text-center">
@@ -285,20 +262,19 @@
 
             <div class="border-t border-slate-700 mt-8 pt-8 text-center">
                 <div class="text-sm text-slate-400">
-                    © 2025 Learning Camp. All rights reserved.
+                    Â© 2025 Learning Camp. All rights reserved.
                 </div>
             </div>
         </div>
     </footer>
 
     <script src="/script.js" defer></script>
+    <script src="site.js"></script>
     <script>
         const openFormBtns = document.querySelectorAll(".open-form-btn"); // get all buttons
             const formModal = document.getElementById("form-modal");
             const closeFormBtn = document.getElementById("close-form");
 
-            const contactForm = document.getElementById("contact-form");
-            const iframe = document.querySelector("iframe[name='hidden-iframe']");
             const thankYouModal = document.getElementById("thank-you-modal");
             const closeBtn = document.getElementById("close-modal");
 
@@ -314,23 +290,6 @@
             closeFormBtn.addEventListener("click", () => {
                 formModal.classList.add("hidden");
                 formModal.classList.remove("flex");
-            });
-
-            // Track submission
-            contactForm.addEventListener("submit", () => {
-                contactForm.dataset.submitted = "true";
-            });
-
-            // Show thank-you modal after iframe load
-            iframe.addEventListener("load", () => {
-                if (contactForm.dataset.submitted === "true") {
-                    formModal.classList.add("hidden"); // close form modal
-                    thankYouModal.classList.remove("hidden");
-                    thankYouModal.classList.add("flex");
-
-                    contactForm.reset();
-                    contactForm.dataset.submitted = "false";
-                }
             });
 
             // Close thank-you modal
