@@ -4,6 +4,15 @@ import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.xml': 'application/xml', '.txt': 'text/plain' };
 http.createServer(async (req, res) => {
+  const sendNotFound = async () => {
+    try {
+      const page = await readFile('404.html');
+      res.writeHead(404, { 'Content-Type': 'text/html' }).end(page);
+    } catch {
+      res.writeHead(404).end('Not found');
+    }
+  };
+
   try {
     const url = new URL(req.url, 'http://localhost:3000');
     const api = url.pathname.match(/^\/api\/(donate|verify|webhook|subscribe|contact)$/);
@@ -19,11 +28,12 @@ http.createServer(async (req, res) => {
     const file = decodeURIComponent(url.pathname === '/' ? '/index.html' : url.pathname).slice(1);
     const type = types[path.extname(file).toLowerCase()];
     // never serve .env, hidden files, server code or anything outside this folder
-    if (!type || file.split(/[\/\\]/).some(p => p.startsWith('.')) || file.startsWith('api/') || file === 'local-server.js') return res.writeHead(404).end('Not found');
+    if (!type || file.split(/[\/\\]/).some(p => p.startsWith('.')) || file.startsWith('api/') || file === 'local-server.js') return sendNotFound();
     const data = await readFile(file);
     res.writeHead(200, { 'Content-Type': type }).end(data);
   } catch (err) {
     if (err.code !== 'ENOENT') console.error(err);
-    res.writeHead(err.code === 'ENOENT' ? 404 : 500).end('Error');
+    if (err.code === 'ENOENT') return sendNotFound();
+    res.writeHead(500).end('Error');
   }
 }).listen(3000, () => console.log('Open http://localhost:3000'));
